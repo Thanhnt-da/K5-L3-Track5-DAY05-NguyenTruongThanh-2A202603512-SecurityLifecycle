@@ -11,9 +11,57 @@
     },
     {
       "loai": "SDT",
-      "mau": ["\\b0\\d{9}\\b"],
+      "mau": [
+        "(?<![\\d+])0[35789]\\d{2}[ .]?\\d{3}[ .]?\\d{3}(?!\\d)",
+        "\\+84[ .]?[35789]\\d[ .]?\\d{3}[ .]?\\d{4}(?!\\d)"
+      ],
+      "diem": 0.7,
+      "ngu_canh": ["số điện thoại", "điện thoại", "sđt", "gọi", "liên hệ", "zalo"],
+      "loai_tru": ["stk", "tài khoản", "khiếu nại", "giao dịch"]
+    },
+    {
+      "loai": "CCCD",
+      "mau": ["(?<!\\d)0\\d{11}(?!\\d)"],
+      "diem": 0.5,
+      "ngu_canh": ["căn cước", "cccd", "cmnd", "định danh"],
+      "loai_tru": ["khiếu nại", "giao dịch", "mã hồ sơ"],
+      "kiem_tra": "ma_tinh_cccd"
+    },
+    {
+      "loai": "BIEN_SO",
+      "mau": ["\\b\\d{2}[A-Z]{1,2}\\d?[- ]?(?:\\d{3}\\.\\d{2}|\\d{4,5})\\b"],
+      "diem": 0.85,
+      "ngu_canh": ["biển số", "xe"],
+      "loai_tru": []
+    },
+    {
+      "loai": "STK",
+      "mau": ["(?<!\\d)\\d{9,14}(?!\\d)"],
+      "diem": 0.2,
+      "ngu_canh": ["stk", "số tài khoản", "tài khoản", "ngân hàng", "chuyển khoản", "chuyển tiền"],
+      "them_khi_co_ngu_canh": 0.6,
+      "loai_tru": ["khiếu nại", "giao dịch", "gọi", "liên hệ", "điện thoại", "sđt"]
+    },
+    {
+      "loai": "THE",
+      "mau": ["(?<!\\d)\\d{4}[ -]?\\d{4}[ -]?\\d{4}[ -]?\\d{4}(?!\\d)"],
       "diem": 0.6,
-      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ"],
+      "ngu_canh": ["thẻ", "card", "visa", "mastercard"],
+      "loai_tru": ["giao dịch", "mã"],
+      "kiem_tra": "luhn"
+    },
+    {
+      "loai": "HO_TEN",
+      "mau": ["(?:(?<=Khách )|(?<=khách )|(?<=tài xế )|(?<=Chị )|(?<=chị )|(?<=Anh )|(?<=anh )|(?<=Ông )|(?<=ông )|(?<=Bà )|(?<=bà )|(?<=thẻ )|(?<=khoản )|(?<=tên ))[A-ZĐÀ-ÝĂƠƯẠ-Ỹ][^\\W\\d_]*(?: [A-ZĐÀ-ÝĂƠƯẠ-Ỹ][^\\W\\d_]*){1,3}"],
+      "diem": 0.6,
+      "ngu_canh": [],
+      "loai_tru": []
+    },
+    {
+      "loai": "DIA_CHI",
+      "mau": ["\\bsố \\d+[A-Za-z]?(?:/\\d+)?(?: (?:ngõ|ngách|hẻm|kiệt) \\d+(?:/\\d+)?)*(?: [A-ZĐÀ-ÝĂƠƯẠ-Ỹ][^\\W\\d_]*){1,5}"],
+      "diem": 0.6,
+      "ngu_canh": ["đón", "giao", "tới", "địa chỉ", "nhà"],
       "loai_tru": []
     }
   ]
