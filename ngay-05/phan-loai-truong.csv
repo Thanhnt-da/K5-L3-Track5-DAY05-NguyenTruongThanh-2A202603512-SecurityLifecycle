@@ -4,18 +4,18 @@ hanh_khach,so_dien_thoai,MAT,co_ban,NĐ 356/2025 Đ3 (số điện thoại),Giá
 hanh_khach,email,MAT,co_ban,NĐ 356/2025 Đ3 k10 (thông tin về tài khoản số của cá nhân; nhóm hiểu gồm email),Giám đốc Trải nghiệm khách hàng
 hanh_khach,ngay_sinh,MAT,co_ban,NĐ 356/2025 Đ3 (ngày sinh),Giám đốc Trải nghiệm khách hàng
 hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,NĐ 356/2025 Đ3 k10 (gắn với tài khoản số của hành khách),Giám đốc Trải nghiệm khách hàng
-chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (vị trí cá nhân xác định qua dịch vụ định vị),Giám đốc Vận hành
-chuyen_di,lich_su_chuyen,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (hành vi trên dịch vụ trực tuyến),Giám đốc Vận hành
-chuyen_di,gia_cuoc_vnd,NOI_BO,khong,Không phải DLCN theo NĐ 356/2025 (giá cước tách riêng không xác định được người),Giám đốc Vận hành
-thanh_toan,so_the_token,MAT,co_ban,NĐ 356/2025 Đ3 k10 (dữ liệu giả danh: vẫn liên kết được với hành khách; cổng thanh toán đảo ngược được),Kế toán trưởng
-thanh_toan,so_the_4_so_cuoi,HAN_CHE,nhay_cam,"NĐ 356/2025 Đ4 (thông tin tài khoản, giao dịch ngân hàng)",Kế toán trưởng
-tai_xe,so_cccd,HAN_CHE,co_ban,NĐ 356/2025 Đ3 (số định danh cá nhân); xếp HAN_CHE vì lộ ra dễ giả mạo danh tính,Trưởng phòng Vận hành tài xế
-tai_xe,anh_cccd,HAN_CHE,co_ban,NĐ 356/2025 Đ3 (ảnh giấy tờ định danh); xếp HAN_CHE vì chứa nhiều dữ liệu định danh cùng lúc,Trưởng phòng Vận hành tài xế
-tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (dữ liệu sinh trắc học: đối chiếu khuôn mặt khi đăng nhập),Trưởng phòng Vận hành tài xế
-tai_xe,bien_so_xe,MAT,co_ban,NĐ 356/2025 Đ3 (biển số xe),Trưởng phòng Vận hành tài xế
-tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (thông tin tài khoản ngân hàng),Trưởng phòng Vận hành tài xế
-tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (dữ liệu sức khỏe),Trưởng phòng Vận hành tài xế
-tai_xe,diem_danh_gia,NOI_BO,co_ban,NĐ 356/2025 Đ3 (thông tin gắn với một tài xế xác định),Trưởng phòng Vận hành tài xế
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (vị trí cá nhân xác định qua dịch vụ định vị),Trưởng khối Vận hành
+chuyen_di,lich_su_chuyen,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (hành vi trên dịch vụ trực tuyến),Trưởng khối Vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,khong,Không phải DLCN theo NĐ 356/2025 (giá cước tách riêng không xác định được người),Trưởng khối Vận hành
+thanh_toan,so_the_token,MAT,co_ban,NĐ 356/2025 Đ3 k10 (dữ liệu giả danh: vẫn liên kết được với hành khách; cổng thanh toán đảo ngược được),Trưởng khối Tài chính
+thanh_toan,so_the_4_so_cuoi,HAN_CHE,nhay_cam,"NĐ 356/2025 Đ4 (thông tin tài khoản, giao dịch ngân hàng)",Trưởng khối Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,NĐ 356/2025 Đ3 (số định danh cá nhân); xếp HAN_CHE vì lộ ra dễ giả mạo danh tính,Trưởng nhóm Quản lý tài xế
+tai_xe,anh_cccd,HAN_CHE,co_ban,NĐ 356/2025 Đ3 (ảnh giấy tờ định danh); xếp HAN_CHE vì chứa nhiều dữ liệu định danh cùng lúc,Trưởng nhóm Quản lý tài xế
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (dữ liệu sinh trắc học: đối chiếu khuôn mặt khi đăng nhập),Trưởng nhóm Quản lý tài xế
+tai_xe,bien_so_xe,MAT,co_ban,NĐ 356/2025 Đ3 (biển số xe),Trưởng nhóm Quản lý tài xế
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (thông tin tài khoản ngân hàng),Trưởng nhóm Quản lý tài xế
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,NĐ 356/2025 Đ4 (dữ liệu sức khỏe),Trưởng nhóm Quản lý tài xế
+tai_xe,diem_danh_gia,NOI_BO,co_ban,NĐ 356/2025 Đ3 (thông tin gắn với một tài xế xác định),Trưởng nhóm Quản lý tài xế
 ho_tro,noi_dung_chat,HAN_CHE,nhay_cam,"NĐ 356/2025 Đ4 (văn bản tự do, có thể chứa dữ liệu nhạy cảm; xếp theo trường hợp xấu nhất)",Trưởng phòng Chăm sóc khách hàng
-bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,"Không phải DLCN theo NĐ 356/2025 (số tổng hợp theo kênh, không gắn với cá nhân)",Trưởng phòng Kế toán
-cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Không phải DLCN theo NĐ 356/2025 (bảng giá đã công bố trên website),Trưởng Vận hành
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,"Không phải DLCN theo NĐ 356/2025 (số tổng hợp theo kênh, không gắn với cá nhân)",Trưởng khối Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Không phải DLCN theo NĐ 356/2025 (bảng giá đã công bố trên website),Trưởng khối Vận hành
