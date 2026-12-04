@@ -6,7 +6,7 @@
 
 ## Thành viên
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 5 và Checkpoint 1 vào cột Phân công.
+Ghi phần việc ở Lab 5 và Checkpoint 1 vào cột Phân công.
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
