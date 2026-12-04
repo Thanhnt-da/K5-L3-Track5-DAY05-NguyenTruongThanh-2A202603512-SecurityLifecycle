@@ -29,5 +29,13 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Thanhnt-da
 
-- Việc đã làm: Phân loại 20 trường theo NĐ 356/2025; viết ma trận truy cập 4 vai trò × 4 lớp (mặc định từ chối, điều kiện `co_ticket`, `trong_ca` cho dữ liệu Hạn chế) và bảo vệ 10 quyết định; xây 8 bộ nhận diện dữ liệu cá nhân và chính sách che theo người nhận (dùng Claude soạn regex, đã công khai trong `ngay-05/lab-5.md`); lập lịch lưu giữ 10 tập theo sàn luật vận tải và lệnh giữ pháp lý; ghép Charter Checkpoint 1 từ RACI Ngày 2, catalog Ngày 3, chất lượng Ngày 4 và thống nhất owner giữa năm file.
-- Điều học được: Ma trận truy cập theo lớp không chặn được từng trường: mở lớp Hạn chế cho chat thì cũng mở căn cước tài xế, nên danh sách mục đích được phép mới là thứ tách hai trường đó. Bộ nhận diện đạt F1 1.00 trên tập dev vẫn lọt tên ở tập kiểm, nên bản đã che vẫn là dữ liệu cá nhân đã giả danh và phải có người đọc lại trước khi giao đi.
+- **Việc đã làm (làm một mình, có Claude hỗ trợ):**
+  - Phân loại 20 trường CaseCo vào 4 lớp, gắn loại dữ liệu cá nhân và điều khoản NĐ 356/2025.
+  - Viết ma trận truy cập 4 vai trò × 4 lớp: mặc định từ chối, dữ liệu Hạn chế cần `co_ticket` và `trong_ca`; bảo vệ kết quả 10 yêu cầu (6 cấp, 4 từ chối).
+  - Xây 8 bộ nhận diện PII (F1 dev từ 0.25 lên 1.00) và chính sách che theo người nhận: token cho SDT và biển số, thay nhãn cho phần còn lại.
+  - Lập lịch lưu giữ 10 tập theo sàn luật (NĐ 174/2016, NĐ 158/2024, TT 71/2024, NĐ 53/2022) và lệnh giữ pháp lý.
+  - Ghép Charter Checkpoint 1 từ RACI Ngày 2, catalog Ngày 3, chất lượng Ngày 4, và thống nhất owner giữa năm file.
+- **Điều học được:**
+  - Ma trận theo lớp không chặn được từng trường: mở lớp Hạn chế cho chat thì cũng mở căn cước tài xế; danh sách mục đích được phép mới tách được hai trường đó.
+  - F1 1.00 trên tập dev không có nghĩa là an toàn: tập kiểm vẫn lọt 12 tên. Bản đã che vẫn là dữ liệu cá nhân đã giả danh, phải có người đọc lại trước khi giao đi.
+  - Token chỉ an toàn khi người giữ khóa tách khỏi người nhận dữ liệu.
