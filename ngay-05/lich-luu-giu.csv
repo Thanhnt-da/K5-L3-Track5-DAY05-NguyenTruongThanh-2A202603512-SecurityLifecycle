@@ -1,11 +1,11 @@
 tap_du_lieu,thoi_han_thang,tinh_tu,can_cu,khi_het_han,owner,ghi_chu
-anh_cccd_tai_xe,,cuoi_nam_tao,,,,
-anh_khuon_mat_tai_xe,,cuoi_nam_tao,,,,
-chat_ho_tro,,cuoi_nam_tao,,,,
-chung_tu_thanh_toan,,cuoi_nam_tao,,,,
-chuyen_di,,cuoi_nam_tao,,,,
-diem_gps_tho,,cuoi_nam_tao,,,,
-du_lieu_gsht,,cuoi_nam_tao,,,,
-ghi_am_tong_dai,,cuoi_nam_tao,,,,
-hinh_anh_lai_xe,,cuoi_nam_tao,,,,
-log_dang_nhap,,cuoi_nam_tao,,,,
+anh_cccd_tai_xe,24,cuoi_nam_tao,"NĐ 356/2025 Đ4 k1 điểm i (nhạy cảm); mục đích xác minh danh tính khi duyệt hồ sơ, chờ Pháp chế xác nhận",XOA,Trưởng phòng Vận hành tài xế,Gồm cả tài xế đã nghỉ: hết mục đích thì xóa
+anh_khuon_mat_tai_xe,12,cuoi_nam_tao,"NĐ 356/2025 Đ4 k1 điểm đ (sinh trắc học); mục đích đối chiếu khi đăng nhập, chờ Pháp chế xác nhận",XOA,Trưởng phòng Vận hành tài xế,Ngắn nhất có thể vì là sinh trắc học
+chat_ho_tro,24,cuoi_nam_tao,"Mục đích giải quyết khiếu nại; Luật 19/2023/QH15 Đ16 Đ17 Đ20; chờ Pháp chế xác nhận",XOA,Trưởng phòng Chăm sóc khách hàng,Năm 2022 đang giữ pháp lý
+chung_tu_thanh_toan,120,cuoi_nam_tao,NĐ 174/2016/NĐ-CP Đ13 (chứng từ ghi sổ tối thiểu 10 năm),XOA,Kế toán trưởng,Hủy theo thủ tục tiêu hủy tài liệu kế toán
+chuyen_di,36,cuoi_nam_tao,NĐ 158/2024/NĐ-CP Đ18 k2 điểm c (hợp đồng điện tử tối thiểu 03 năm),AN_DANH,Giám đốc Vận hành,Giữ số liệu tổng hợp cho mô hình giá
+diem_gps_tho,12,cuoi_nam_tao,"Mục đích tính cước và đối soát; không phải dữ liệu GSHT nên không theo TT 71/2024; chờ Pháp chế xác nhận",XOA,Giám đốc Vận hành,GPS từ app tài xế
+du_lieu_gsht,12,cuoi_nam_tao,TT 71/2024/TT-BCA Đ11 k5 (tối thiểu 01 năm),XOA,Giám đốc Vận hành,Năm 2022 đang giữ pháp lý
+ghi_am_tong_dai,12,cuoi_nam_tao,"Mục đích giải quyết khiếu nại và đào tạo; Luật 19/2023/QH15 Đ16 Đ17 Đ20; chờ Pháp chế xác nhận",XOA,Trưởng phòng Chăm sóc khách hàng,Năm 2022 đang giữ pháp lý
+hinh_anh_lai_xe,3,cuoi_nam_tao,TT 71/2024/TT-BCA Đ11 k5 (tối thiểu 03 tháng),XOA,Trưởng phòng Vận hành tài xế,Camera giám sát người lái
+log_dang_nhap,12,cuoi_nam_tao,"Mục đích điều tra sự cố an ninh; chờ Pháp chế: NĐ 53/2022 Đ26 có áp dụng không",XOA,Giám đốc An ninh thông tin,
