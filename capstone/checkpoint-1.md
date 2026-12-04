@@ -25,3 +25,9 @@ Cùng một CDE phải có cùng owner ở mọi nơi. Ghi owner nhóm dùng cho
 ## Điểm yếu nhất nhóm tự thấy
 
 Owner chỉ khớp giữa năm file sau khi nhóm sửa ở Ngày 5, và vẫn còn hai chỗ hở: RACI Ngày 2 không có quyết định nào về dữ liệu tài xế, và dữ liệu hành khách được ghi owner là Giám đốc Trải nghiệm khách hàng ở Ngày 5 trong khi RACI giao quyết định dùng số điện thoại hành khách cho Trưởng khối Vận hành. Ngoài ra, bộ nhận diện dữ liệu cá nhân bằng regex đạt 1.00 trên tập dev nhưng đã lọt 12 tên ở tập kiểm trước khi sửa, nên bản che chưa đủ tin cậy để giao ra ngoài mà không có người đọc lại.
+
+**Cách sửa:**
+
+1. Hội đồng Dữ liệu thêm vào RACI một quyết định về dữ liệu tài xế (ví dụ "Duyệt hoặc thu hồi hồ sơ tài xế"), A là Trưởng nhóm Quản lý tài xế, và ghi rõ ranh giới: khóa `tai_xe_id` trong bảng chuyến thuộc Trưởng khối Vận hành, hồ sơ tài xế thuộc Trưởng nhóm Quản lý tài xế.
+2. Hội đồng Dữ liệu chốt một owner cho dữ liệu hành khách. Nếu giữ Trưởng khối Vận hành theo RACI thì sửa cột `owner` của 5 trường `hanh_khach` trong `ngay-05/phan-loai-truong.csv`; nếu giao Giám đốc Trải nghiệm khách hàng thì sửa chữ A của quyết định SMS trong RACI. Sau đó chạy lại bảng soát chéo owner.
+3. Mọi bản che trước khi giao ra ngoài phải được steward đọc mẫu ít nhất 20 dòng; bộ nhận diện được thử trên một tập mới mỗi quý, không chỉ trên tập dev đã dùng để viết regex.
